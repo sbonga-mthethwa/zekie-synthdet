@@ -1,0 +1,4 @@
+repository "SynthDet/SynthDet 2025-07-01_15-03-57@11270440337163@cloud"
+  path "/"
+    br "/main"
+    co "/main"
